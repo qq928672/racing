@@ -1,0 +1,25 @@
+{
+  "name": "corner-rush",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build --base=./",
+    "preview": "vite preview",
+    "test": "node test.mjs",
+    "models": "node models.mjs",
+    "bench": "node check.mjs",
+    "test:browser": "node static-test.mjs"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.3",
+    "@types/three": "^0.180.0",
+    "playwright-core": "^1.66.0",
+    "three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3"
+  }
+}

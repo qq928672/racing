@@ -1,0 +1,22 @@
+{
+  "id": "dodgem",
+  "name": "樂園碰碰車",
+  "track": 1.04,
+  "wheelbase": 1.04,
+  "radius": 0.14,
+  "halfWidth": 0.885,
+  "halfLength": 1.12,
+  "centerZ": 0,
+  "speed": 27,
+  "acc": 8.85,
+  "brake": 19,
+  "turn": 1.76,
+  "grip": 9.2,
+  "slope": 1,
+  "slide": 1.32,
+  "keep": 0.95,
+  "rearZ": 0.52,
+  "tag": "雙座氣墊圈，抗撞穩定",
+  "driftAngle": 0.48,
+  "wheels": 4
+}

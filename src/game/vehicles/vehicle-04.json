@@ -1,0 +1,22 @@
+{
+  "id": "bumper",
+  "name": "碰碰車",
+  "track": 0.94,
+  "wheelbase": 1.04,
+  "radius": 0.14,
+  "halfWidth": 0.75,
+  "halfLength": 1,
+  "centerZ": 0,
+  "speed": 26,
+  "acc": 9,
+  "brake": 19,
+  "turn": 1.83,
+  "grip": 8.5,
+  "slope": 1,
+  "slide": 1.32,
+  "keep": 0.89,
+  "rearZ": 0.52,
+  "tag": "耐推擠，碰撞保速",
+  "driftAngle": 0.51,
+  "wheels": 4
+}

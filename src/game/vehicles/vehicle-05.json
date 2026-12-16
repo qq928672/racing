@@ -1,0 +1,22 @@
+{
+  "id": "vehicle-05",
+  "name": "野狼",
+  "track": 0,
+  "wheelbase": 1.275,
+  "radius": 0.301,
+  "halfWidth": 0.33,
+  "halfLength": 0.95,
+  "centerZ": 0,
+  "speed": 33,
+  "acc": 10.6,
+  "brake": 19,
+  "turn": 1.7,
+  "grip": 7.5,
+  "slope": 1,
+  "slide": 1.32,
+  "keep": 0.68,
+  "rearZ": 0.635,
+  "tag": "直線極速高，提早煞車",
+  "driftAngle": 0.51,
+  "wheels": 2
+}

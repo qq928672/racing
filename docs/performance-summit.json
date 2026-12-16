@@ -1,0 +1,72 @@
+{
+  "browser": "159.0.8154.60",
+  "cpu": "Intel(R) Core(TM) 7 150U",
+  "gpu": "ANGLE (Intel, Intel(R) Graphics (0x0000A7AC) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "race": {
+    "id": "summit",
+    "grid": [
+      5,
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "mirror": 1,
+    "cars": [
+      {
+        "finishSeconds": 88.13333333332912,
+        "metres": 3298.236318936857
+      },
+      {
+        "finishSeconds": null,
+        "metres": 1525.3974020024305
+      },
+      {
+        "finishSeconds": null,
+        "metres": 1570.614624346068
+      },
+      {
+        "finishSeconds": null,
+        "metres": 1522.6664437701563
+      },
+      {
+        "finishSeconds": 72.38888888889228,
+        "metres": 3298.009848601653
+      },
+      {
+        "finishSeconds": null,
+        "metres": 1494.0492531913758
+      }
+    ],
+    "stats": {
+      "fps": 59.920325596225496,
+      "low": 52.21160476799565,
+      "p95": 16.80000000000291,
+      "n": 5281
+    },
+    "sectors": [
+      59.1,
+      60,
+      60,
+      59.9,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60,
+      60
+    ],
+    "mem": {
+      "geometries": 215,
+      "textures": 11
+    }
+  }
+}

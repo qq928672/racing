@@ -1,0 +1,22 @@
+{
+  "id": "cart",
+  "name": "購物車",
+  "track": 0.56,
+  "wheelbase": 0.84,
+  "radius": 0.081,
+  "halfWidth": 0.37,
+  "halfLength": 0.61,
+  "centerZ": 0,
+  "speed": 27,
+  "acc": 10.5,
+  "brake": 19,
+  "turn": 1.94,
+  "grip": 5.3,
+  "slope": 1,
+  "slide": 1.32,
+  "keep": 0.59,
+  "rearZ": 0.42,
+  "tag": "側滑幅度大，擅長長彎",
+  "driftAngle": 0.66,
+  "wheels": 4
+}
